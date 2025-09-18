@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Hangman (with words.txt)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/hangman/main4.py",
+            "console": "integratedTerminal",
+            "args": ["words.txt"]
+        }
+    ]
+}
